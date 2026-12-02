@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Melissa Barbeito · Learning Operations & Customer Enablement</title>
+<meta name="description" content="Learning Operations & Customer Enablement en Barcelona. Formación digital, onboarding, LMS, automatización e IA.">
+<meta property="og:title" content="Melissa Barbeito · Learning Operations & Customer Enablement">
+<meta property="og:description" content="Hago que la formación y el onboarding funcionen a escala, con datos, automatización e IA.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231e5b4f'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' fill='white' text-anchor='middle'%3EMB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#f6f7f4; --surface:#ffffff; --ink:#17211e; --muted:#58645f; --line:#dfe4e0;
+  --accent:#1e5b4f; --accent-soft:#e3efeb; --warm:#c9792b;
+  --display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body:"Inter", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#101614; --surface:#18201d; --ink:#e8eeeb; --muted:#9fb0a9; --line:#2a3531;
+  --accent:#6cc7b0; --accent-soft:#1a302b; --warm:#e8a35f; color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+a{color:var(--accent)}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
+html[lang="es"] [data-l="en"], html[lang="en"] [data-l="es"]{display:none!important}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.brand{font-family:var(--display);font-weight:700;font-size:18px;color:var(--ink);text-decoration:none}
+.nav-links{display:flex;gap:22px;align-items:center;font-size:15px}
+.nav-links a{color:var(--muted);text-decoration:none}
+.nav-links a:hover{color:var(--ink)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{font:inherit;font-size:13px;font-weight:600;border:0;background:none;color:var(--muted);padding:5px 11px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--accent);color:var(--surface)}
+@media (max-width:640px){.nav-links a{display:none}}
+
+/* hero */
+.hero{padding-block:76px 56px}
+.eyebrow{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(36px,6vw,64px);line-height:1.04;letter-spacing:-.02em;margin:0 0 22px;text-wrap:balance;max-width:16ch}
+h1 em{font-style:normal;color:var(--accent)}
+.lead{font-size:clamp(18px,2.2vw,21px);color:var(--muted);max-width:62ch;margin:0 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;text-decoration:none;padding:11px 18px;border-radius:10px;border:1px solid var(--line);color:var(--ink);background:var(--surface)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.btn:hover{border-color:var(--accent)}
+
+/* metrics */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-bottom:88px}
+.metric{background:var(--surface);padding:22px 20px}
+.metric b{display:block;font-family:var(--display);font-size:clamp(26px,3.4vw,36px);line-height:1.1;color:var(--ink);font-variant-numeric:tabular-nums}
+.metric span{font-size:14px;color:var(--muted)}
+@media (max-width:760px){.metrics{grid-template-columns:repeat(2,1fr)}}
+
+/* sections */
+section{scroll-margin-top:80px}
+h2{font-family:var(--display);font-weight:700;font-size:clamp(28px,3.6vw,40px);letter-spacing:-.01em;margin:0 0 10px}
+.section-sub{color:var(--muted);margin:0 0 32px;max-width:60ch}
+.block{margin-bottom:96px}
+
+/* cases */
+.cases{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+@media (max-width:760px){.cases{grid-template-columns:1fr}}
+.case{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.case .where{font-size:13px;font-weight:600;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+.case h3{font-family:var(--display);font-weight:700;font-size:22px;line-height:1.2;margin:0}
+.case dl{margin:0;display:grid;gap:8px}
+.case dt{font-size:13px;font-weight:600;color:var(--accent)}
+.case dd{margin:0;font-size:15.5px}
+.result{margin-top:auto;padding-top:12px;border-top:1px dashed var(--line);font-family:var(--display);font-weight:700;font-size:18px;color:var(--ink)}
+.result small{display:block;font-family:var(--body);font-weight:400;font-size:14px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12.5px;padding:3px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-weight:600}
+
+/* experience */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 26px 24px}
+.timeline li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.timeline .when{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.timeline .role{font-weight:600}
+.timeline p{margin:4px 0 0;color:var(--muted);font-size:15.5px;max-width:70ch}
+
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:760px){.skills{grid-template-columns:1fr}}
+.skill{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
+.skill h3{font-size:16px;margin:0 0 8px}
+.skill p{margin:0;font-size:15px;color:var(--muted)}
+
+/* contact */
+.contact{background:var(--accent);color:var(--surface);border-radius:20px;padding:44px 36px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.contact h2{color:var(--surface)}
+.contact p{margin:0;opacity:.9;max-width:52ch}
+.contact .btn{background:var(--surface);color:var(--accent);border-color:var(--surface)}
+.contact .btn.ghost{background:transparent;color:var(--surface);border-color:color-mix(in srgb,var(--surface) 60%,transparent)}
+@media (prefers-color-scheme: dark){.contact{background:var(--accent-soft);color:var(--ink)}.contact h2{color:var(--ink)}.contact .btn{background:var(--accent);color:var(--bg);border-color:var(--accent)}.contact .btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}}
+
+footer{padding-block:36px 48px;color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+:focus-visible{outline:2px solid var(--warm);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">Melissa Barbeito</a>
+    <nav class="nav-links" aria-label="Secciones">
+      <a href="#casos"><span data-l="es">Casos</span><span data-l="en">Case studies</span></a>
+      <a href="#experiencia"><span data-l="es">Experiencia</span><span data-l="en">Experience</span></a>
+      <a href="#contacto"><span data-l="es">Contacto</span><span data-l="en">Contact</span></a>
+      <div class="lang" role="group" aria-label="Idioma / Language">
+        <button type="button" data-set="es" aria-pressed="true">ES</button>
+        <button type="button" data-set="en" aria-pressed="false">EN</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+
+  <section class="hero">
+    <p class="eyebrow">Learning Operations & Customer Enablement · Barcelona</p>
+    <h1>
+      <span data-l="es">Hago que la formación y el onboarding <em>funcionen a escala</em>.</span>
+      <span data-l="en">I make learning and onboarding <em>work at scale</em>.</span>
+    </h1>
+    <p class="lead">
+      <span data-l="es">Más de 10 años diseñando y operando experiencias de aprendizaje digital y journeys de cliente: desde mis propios cursos online hasta el campus de una escuela de negocios con 14.000 alumnos activos. Ingeniera Informática y Máster en Inteligencia Artificial: uso los datos, la automatización y la IA para que las personas aprendan, se queden y obtengan valor.</span>
+      <span data-l="en">10+ years designing and running digital learning experiences and customer journeys, from my own online courses to the campus of a business school with 14,000 active learners. Computer Engineer with a Master's in Artificial Intelligence: I use data, automation and AI so that people learn, stay and get value.</span>
+    </p>
+    <div class="cta">
+      <a class="btn primary" href="#contacto"><span data-l="es">Hablemos</span><span data-l="en">Get in touch</span></a>
+      <a class="btn" href="Melissa_Barbeito_CV_ES.pdf" data-l="es" download>Descargar CV (ES)</a>
+      <a class="btn" href="Melissa_Barbeito_CV_EN.pdf" data-l="en" download>Download CV (EN)</a>
+      <a class="btn" href="https://www.linkedin.com/in/melissabarbeito/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </section>
+
+  <div class="metrics" role="list">
+    <div class="metric" role="listitem"><b>14.000</b>
+      <span data-l="es">alumnos activos en el campus que superviso</span><span data-l="en">active learners on the campus I oversee</span></div>
+    <div class="metric" role="listitem"><b>40% → 20%</b>
+      <span data-l="es">abandono de los programas, con sesiones de apoyo en directo</span><span data-l="en">programme dropout, helped by live learner support</span></div>
+    <div class="metric" role="listitem"><b>+40%</b>
+      <span data-l="es">retención con onboarding y acompañamiento automatizados</span><span data-l="en">retention with automated onboarding and support</span></div>
+    <div class="metric" role="listitem"><b>25.000+</b>
+      <span data-l="es">usuarios en la comunidad de formación que creé</span><span data-l="en">users in the learning community I built</span></div>
+  </div>
+
+  <section id="casos" class="block">
+    <h2><span data-l="es">Casos</span><span data-l="en">Case studies</span></h2>
+    <p class="section-sub">
+      <span data-l="es">Cuatro proyectos reales: el reto, lo que hice y lo que cambió.</span>
+      <span data-l="en">Four real projects: the challenge, what I did and what changed.</span>
+    </p>
+    <div class="cases">
+
+      <article class="case">
+        <span class="where">SereniBaby · 2024–2025</span>
+        <h3><span data-l="es">SonIA: asistente de IA 24/7 en WhatsApp</span><span data-l="en">SonIA: a 24/7 AI assistant on WhatsApp</span></h3>
+        <dl>
+          <dt><span data-l="es">Reto</span><span data-l="en">Challenge</span></dt>
+          <dd><span data-l="es">Las familias tenían dudas también de madrugada, cuando las asesoras no estaban disponibles.</span><span data-l="en">Families had questions at night too, when the human sleep coaches were not available.</span></dd>
+          <dt><span data-l="es">Qué hice</span><span data-l="en">What I did</span></dt>
+          <dd><span data-l="es">Diseñé y lancé SonIA, un asistente de IA en WhatsApp que respondía usando el caso de cada familia, su registro diario de sueño y el historial de la conversación.</span><span data-l="en">I designed and launched SonIA, a WhatsApp AI assistant that answered using each family's case, their daily sleep log and the conversation history.</span></dd>
+        </dl>
+        <p class="result"><span data-l="es">Soporte 24/7 sin ampliar el equipo</span><span data-l="en">24/7 support without growing the team</span></p>
+        <div class="tags"><span class="tag">WhatsApp</span><span class="tag"><span data-l="es">IA generativa</span><span data-l="en">Generative AI</span></span><span class="tag"><span data-l="es">Automatización</span><span data-l="en">Automation</span></span></div>
+      </article>
+
+      <article class="case">
+        <span class="where">BIG School · 2025–<span data-l="es">hoy</span><span data-l="en">today</span></span>
+        <h3><span data-l="es">Dashboard de KPIs en tiempo real con Claude Code</span><span data-l="en">A real-time KPI dashboard built with Claude Code</span></h3>
+        <dl>
+          <dt><span data-l="es">Reto</span><span data-l="en">Challenge</span></dt>
+          <dd><span data-l="es">Los KPIs de producto vivían en un Excel que se actualizaba a mano, copiando y pegando datos: lento y con errores.</span><span data-l="en">Product KPIs lived in an Excel file updated by hand with copy-paste: slow and error-prone.</span></dd>
+          <dt><span data-l="es">Qué hice</span><span data-l="en">What I did</span></dt>
+          <dd><span data-l="es">Construí con Claude Code, un agente de IA para programar, un dashboard de KPIs de producto en tiempo real.</span><span data-l="en">I used Claude Code, an AI coding agent, to build a real-time product KPI dashboard.</span></dd>
+        </dl>
+        <p class="result"><span data-l="es">Adiós al reporting manual</span><span data-l="en">Manual reporting replaced</span><small><span data-l="es">Menos errores y decisiones a tiempo</span><span data-l="en">Fewer errors and timely decisions</span></small></p>
+        <div class="tags"><span class="tag">Claude Code</span><span class="tag">KPIs</span><span class="tag"><span data-l="es">Datos</span><span data-l="en">Data</span></span></div>
+      </article>
+
+      <article class="case">
+        <span class="where">SereniBaby · 2024–2025</span>
+        <h3><span data-l="es">Onboarding automatizado de principio a fin</span><span data-l="en">End-to-end automated onboarding</span></h3>
+        <dl>
+          <dt><span data-l="es">Reto</span><span data-l="en">Challenge</span></dt>
+          <dd><span data-l="es">Convertir cada compra en un plan útil desde el primer día, y evitar el abandono en los primeros días, los más difíciles.</span><span data-l="en">Turn every purchase into a useful plan from day one, and prevent drop-off in the hardest first days.</span></dd>
+          <dt><span data-l="es">Qué hice</span><span data-l="en">What I did</span></dt>
+          <dd><span data-l="es">Tras la compra, un formulario de diagnóstico generaba automáticamente un plan personalizado en PDF, enviado por email y WhatsApp con un registro diario. Detecté con datos el punto de mayor abandono y creé una secuencia de acompañamiento.</span><span data-l="en">After purchase, an intake form automatically generated a personalised PDF plan, sent by email and WhatsApp with a daily log. I used data to find the biggest drop-off point and built a support sequence for it.</span></dd>
+        </dl>
+        <p class="result">+40% <span data-l="es">retención</span><span data-l="en">retention</span> · +30% <span data-l="es">conversión de leads</span><span data-l="en">lead conversion</span></p>
+        <div class="tags"><span class="tag">CRM</span><span class="tag">Email</span><span class="tag">WhatsApp</span><span class="tag">Lifecycle</span></div>
+      </article>
+
+      <article class="case">
+        <span class="where">Meli Sleep Coach · 2018–2024</span>
+        <h3><span data-l="es">Cursos online para una comunidad de 25.000+</span><span data-l="en">Online courses for a 25,000+ community</span></h3>
+        <dl>
+          <dt><span data-l="es">Reto</span><span data-l="en">Challenge</span></dt>
+          <dd><span data-l="es">Convertir contenido especializado sobre sueño infantil en formación práctica y accesible para madres y padres.</span><span data-l="en">Turn specialised content on infant sleep into practical, accessible learning for parents.</span></dd>
+          <dt><span data-l="es">Qué hice</span><span data-l="en">What I did</span></dt>
+          <dd><span data-l="es">Diseñé e impartí 3 cursos online por etapa de desarrollo, además de ebooks y webinars, con funnels automatizados desde el primer contacto hasta el onboarding.</span><span data-l="en">I designed and delivered 3 online courses by developmental stage, plus ebooks and webinars, with automated funnels from first contact to onboarding.</span></dd>
+        </dl>
+        <p class="result">25.000+ <span data-l="es">usuarios</span><span data-l="en">users</span> · +8% <span data-l="es">conversión</span><span data-l="en">conversion</span></p>
+        <div class="tags"><span class="tag">Make</span><span class="tag">Mailchimp</span><span class="tag">Manychat</span><span class="tag">A/B testing</span></div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="experiencia" class="block">
+    <h2><span data-l="es">Experiencia</span><span data-l="en">Experience</span></h2>
+    <p class="section-sub">
+      <span data-l="es">De la consultoría tecnológica al emprendimiento y de vuelta a la empresa: siempre entre las personas, los procesos y la tecnología.</span>
+      <span data-l="en">From tech consulting to founding my own businesses and back into a company: always between people, processes and technology.</span>
+    </p>
+    <ol class="timeline">
+      <li><span class="when">2025 – <span data-l="es">hoy</span><span data-l="en">present</span></span>
+        <div class="role">Product Operations Specialist · BIG School</div>
+        <p><span data-l="es">Escuela de negocios digital: 8 másters, 32.000 alumnos en el campus. Operaciones del campus (LearnDash), datos y mejora continua de la experiencia de aprendizaje.</span><span data-l="en">Digital business school: 8 master's programmes, 32,000 learners on the campus. Campus operations (LearnDash), data and continuous improvement of the learning experience.</span></p></li>
+      <li><span class="when">2024 – 2025</span>
+        <div class="role">Project & Operations Manager (<span data-l="es">Cofundadora</span><span data-l="en">Co-founder</span>) · SereniBaby</div>
+        <p><span data-l="es">Plataforma de aprendizaje digital para familias, con asistente de IA en WhatsApp.</span><span data-l="en">Digital learning platform for families, with an AI assistant on WhatsApp.</span></p></li>
+      <li><span class="when">2018 – 2024</span>
+        <div class="role"><span data-l="es">Responsable de Formación Online y CX (Fundadora)</span><span data-l="en">Online Education & Customer Experience Manager (Founder)</span> · Meli Sleep Coach</div>
+        <p><span data-l="es">Plataforma de formación online con una comunidad de más de 25.000 usuarios.</span><span data-l="en">Online education platform with a community of 25,000+ users.</span></p></li>
+      <li><span class="when">2015 – 2024</span>
+        <div class="role"><span data-l="es">Responsable de Operaciones y CX (Cofundadora)</span><span data-l="en">Operations & Customer Experience Manager (Co-founder)</span> · Balance Medical Center</div>
+        <p><span data-l="es">Equipo de 8 profesionales y más de 3.000 pacientes. Digitalicé CRM y reservas: +50% de reservas online.</span><span data-l="en">Team of 8 professionals and 3,000+ patients. Digitalised CRM and booking: +50% online bookings.</span></p></li>
+      <li><span class="when">2009 – 2015</span>
+        <div class="role"><span data-l="es">Responsable de Operaciones y CX (Cofundadora)</span><span data-l="en">Operations & Customer Experience Manager (Co-founder)</span> · Armandeus</div>
+        <p><span data-l="es">Equipo de 10 personas y cartera de más de 500 clientes: +35% de ingresos con venta cruzada.</span><span data-l="en">Team of 10 and a portfolio of 500+ clients: revenue +35% through cross-selling.</span></p></li>
+      <li><span class="when">2006 – 2008</span>
+        <div class="role"><span data-l="es">Consultora SAP Business One</span><span data-l="en">SAP Business One Consultant</span> · Celeritech Solutions</div>
+        <p><span data-l="es">Implantaciones completas en pymes, con formación a usuarios finales y puesta en marcha.</span><span data-l="en">Full implementations for SMEs, including end-user training and go-live.</span></p></li>
+    </ol>
+  </section>
+
+  <section class="block" aria-labelledby="skills-h">
+    <h2 id="skills-h"><span data-l="es">Con qué trabajo</span><span data-l="en">What I work with</span></h2>
+    <p class="section-sub">
+      <span data-l="es">Máster en Inteligencia Artificial (BIG School, 2026) · Ingeniería Informática (Universidad Metropolitana) · Español nativo, inglés profesional, catalán (comprensión).</span>
+      <span data-l="en">Master's in Artificial Intelligence (BIG School, 2026) · BSc in Computer Engineering (Universidad Metropolitana) · Spanish (native), English (professional working proficiency), Catalan (reading and listening).</span>
+    </p>
+    <div class="skills">
+      <div class="skill"><h3><span data-l="es">Formación y enablement</span><span data-l="en">Learning & enablement</span></h3>
+        <p>LearnDash, Kajabi, Teachable, Hotmart, WordPress · <span data-l="es">diseño de cursos, onboarding, webinars, contenido multimedia (Canva, CapCut)</span><span data-l="en">course design, onboarding, webinars, multimedia content (Canva, CapCut)</span></p></div>
+      <div class="skill"><h3><span data-l="es">Automatización e IA</span><span data-l="en">Automation & AI</span></h3>
+        <p>Claude, Claude Code, OpenAI, Lovable · Make, n8n, Zapier, API / webhooks · WhatsApp Business</p></div>
+      <div class="skill"><h3><span data-l="es">Clientes y datos</span><span data-l="en">Customers & data</span></h3>
+        <p>ActiveCampaign, Mailchimp, CRM, Manychat · <span data-l="es">dashboards de KPIs, Google Analytics, A/B testing</span><span data-l="en">KPI dashboards, Google Analytics, A/B testing</span></p></div>
+    </div>
+  </section>
+
+  <section id="contacto" class="block">
+    <div class="contact">
+      <div>
+        <h2><span data-l="es">¿Hablamos?</span><span data-l="en">Let's talk</span></h2>
+        <p><span data-l="es">Busco roles de Learning Operations, Customer Enablement y Customer Success en Barcelona (híbrido) o en remoto.</span><span data-l="en">I am looking for Learning Operations, Customer Enablement and Customer Success roles in Barcelona (hybrid) or remote.</span></p>
+      </div>
+      <div class="cta">
+        <a class="btn" href="mailto:barbeitomeli@gmail.com">barbeitomeli@gmail.com</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/melissabarbeito/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Melissa Barbeito Zurilla · Barcelona</span>
+    <span><span data-l="es">Diseñado y construido con Claude Code · Publicado en Vercel</span><span data-l="en">Designed and built with Claude Code · Deployed on Vercel</span></span>
+  </footer>
+</main>
+
+<script>
+(function(){
+  var saved=null; try{saved=localStorage.getItem("lang")}catch(e){}
+  var lang=saved||((navigator.language||"es").toLowerCase().indexOf("es")===0?"es":"en");
+  function set(l){
+    document.documentElement.lang=l;
+    document.querySelectorAll(".lang button").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.set===l))});
+    try{localStorage.setItem("lang",l)}catch(e){}
+  }
+  document.querySelectorAll(".lang button").forEach(function(b){b.addEventListener("click",function(){set(b.dataset.set)})});
+  set(lang);
+})();
+</script>
+</body>
+</html>
